@@ -1,0 +1,25 @@
+{
+    "name": "iconify-set/token-branded",
+    "description": "Web3 Icons Branded from Iconify: a PHP enum of every icon name, plus the set's Iconify JSON data.",
+    "type": "iconify-set",
+    "keywords": [
+        "iconify",
+        "icons",
+        "enum",
+        "token-branded"
+    ],
+    "homepage": "https://github.com/abetwothree/iconify-sets",
+    "license": "MIT",
+    "support": {
+        "issues": "https://github.com/abetwothree/iconify-sets/issues",
+        "source": "https://github.com/iconify-set/token-branded"
+    },
+    "require": {
+        "php": "^8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "IconifySet\\": "src/"
+        }
+    }
+}
