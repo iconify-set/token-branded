@@ -49,12 +49,12 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 | | |
 |---|---|
 | Iconify prefix | `token-branded` |
-| Icons | 4,103 |
+| Icons | 4,105 |
 | Deprecated icons | 85 (hidden by Iconify, still rendered) |
 | Author | [0xa3k5](https://github.com/0xa3k5/web3icons) |
 | License | [MIT](https://github.com/0xa3k5/web3icons/blob/main/LICENCE) (`MIT`) |
 | Category | Logos |
-| Upstream version | 4.0.62 |
+| Upstream version | 4.1.1 |
 | Grid height | 24px |
 | Colors | Multicolor (fixed palette) |
 

@@ -3544,6 +3544,12 @@ enum TokenBranded: string
     /** @see https://icones.js.org/collection/token-branded?icon=token-branded:elu-background */
     case EluBackground = 'token-branded:elu-background';
 
+    /** @see https://icones.js.org/collection/token-branded?icon=token-branded:elysium */
+    case Elysium = 'token-branded:elysium';
+
+    /** @see https://icones.js.org/collection/token-branded?icon=token-branded:elysium-background */
+    case ElysiumBackground = 'token-branded:elysium-background';
+
     /** @see https://icones.js.org/collection/token-branded?icon=token-branded:emagic */
     case Emagic = 'token-branded:emagic';
 
